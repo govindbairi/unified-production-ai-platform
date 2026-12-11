@@ -1,0 +1,12 @@
+services:
+  unified-ai-platform:
+    build: .
+    container_name: unified-production-ai-platform
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_NAME=Unified Production AI Platform
+      - APP_VERSION=1.0.0
+      - SIMILARITY_THRESHOLD=0.90
+      - CONFIDENCE_THRESHOLD=0.85
+    restart: unless-stopped
